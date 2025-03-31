@@ -55,4 +55,4 @@ We should also additionally earn 10 points for the "party" our PAMIs will throw 
 The goal of our Big Bot is to create tribunes of at least 2 floors.
 If we create 2 tribunes of 2 floors each, it should give us 2 x (8 + 4) = 24 points.
 
-For the deplacements of the Big Bot we plan to use a camera to locate tribunes and give the Big Bot instructions about the directions and the state it should take. If we don't manage to setup this with the equipment we have, we might hardcode the behaviour of the robot.
+For the movements of the Big Bot we plan to use a camera to locate tribunes and give the Big Bot instructions about the directions and the state it should take. If we don't manage to setup this with the equipment we have, we might hardcode the behavior of the robot.
