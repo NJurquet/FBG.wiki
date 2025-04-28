@@ -32,7 +32,7 @@ This robot is the main one doing important actions during the whole match time.
 The goal of this robot is to deploy a banner, create tribunes with planks and cans, return to a finishing area, and predict the match score.
 Our Big Bot was controlled by a Raspberry Pi.
 
-| Front | Back |
-|:-:|:-:|
-| ![20250423_124301](https://github.com/user-attachments/assets/d65ac873-6ea3-4ac6-8f7d-fc76a6efd51f) | ![20250423_124314](https://github.com/user-attachments/assets/16964a73-ee5e-46f1-af2f-feba0f73df14) |
+![20250423_124301](https://github.com/user-attachments/assets/d65ac873-6ea3-4ac6-8f7d-fc76a6efd51f)
+
+![20250423_124314](https://github.com/user-attachments/assets/16964a73-ee5e-46f1-af2f-feba0f73df14)
 
