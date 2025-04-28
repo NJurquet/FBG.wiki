@@ -13,4 +13,4 @@ _Hardware PCB schematic, circuit diagram, components, BOM, tools/software used..
 ## Software
 
 _Explanation of code structure and how it was designed. Class diagram, Sequence diagram, libraries, tools/software used...
-The setup is already written in [README.md](https://github.com/NJurquet/FBG/blob/b7d8c61365b374cd95e109d468071cb6ef5c5660/README.md)_
+The setup is already written in [README.md](https://github.com/NJurquet/FBG/blob/main/README.md)_
