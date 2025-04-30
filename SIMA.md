@@ -8,7 +8,12 @@ _Everything related to the mechanical part of the robots: body (materials, dimen
 
 ## Hardware
 
-_Circuit diagram, components, BOM, power supply..._
+## Hardware
+
+### 🔧 Structure
+
+
+- **3D Printed Parts**: Custom mounts and supports [3D files .STL and .STEP](https://github.com/NJurquet/FBG/tree/main/SIMA/3D_design)
 
 ## Software
 
