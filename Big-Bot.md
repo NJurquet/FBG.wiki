@@ -59,11 +59,20 @@ _Describe how the Big Bot work in terms of actions to earn points._
 - **Limit Switches**:  
   - 2 × Momentary switches  
     [🔗 Product link](https://www.amazon.com.be/-/en/InduSKY-Switch-Momentary-Instant-Switches/dp/B08734MSDD)
+
 - **Ultrasonic sensors**:
   - 7 x HC-SR04  
     [🔗 Product link](https://www.amazon.com.be/-/en/Ultrasonic-Compatible-HC-SR04-Distance-Supports/dp/B0DRXYF81G)
 
 - **PCB**: Custom-designed PCB (details TBD)
+
+---
+
+### Display
+
+- **I2C LCD 4x20 characters**:  
+  - 1 × HD44780 2004 Ecran LCD 4x20
+  [🔗 Product link](https://www.amazon.fr/gp/product/B0822Q96CX/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&th=1)
 
 ## Schematic
 
