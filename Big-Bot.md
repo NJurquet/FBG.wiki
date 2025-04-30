@@ -2,16 +2,25 @@
 
 _Describe how the Big Bot work in terms of actions to earn points._
 
-## Hardware
+## Mechanical
 
-### 🔧 Structure
-
+_Everything related to the mechanical part of the robot: body (materials, dimensions), mechanisms (cans grabbers, stepper belt, wheels, tribune builder plate), 3D prints, tools/software used..._
 - **Chassis**: MakerBeam 15mm profile set  
 - **Wheels**: 2 × 65mm rubber wheels  
 - **Caster Wheels**: 3 × 155mm caster wheels [🔗Product link](https://www.amazon.com.be/-/en/Bearings-Bearing-Transfer-Conveyor-Capacity/dp/B0CCXHRM29)
 - **3D Printed Parts**: Custom mounts and supports [3D files .STL and .STEP](https://github.com/NJurquet/FBG/tree/main/BIG_BOT/3D_design)
 
----
+## Hardware
+
+### PCB schematic
+
+The custom PCB used for our project was designed using [KiCad](https://www.kicad.org/).
+
+_[Schematic image]_
+
+### Circuit diagram
+
+_[Circuit image]_
 
 ### 🔌 Power Supply
 
@@ -61,10 +70,6 @@ _Describe how the Big Bot work in terms of actions to earn points._
 
 - **I2C LCD 4x20 characters**:  
   - 1 × HD44780 2004 Ecran LCD 4x20 [🔗Product link](https://www.amazon.fr/gp/product/B0822Q96CX/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&th=1)
-
-## Schematic
-
-_Hardware PCB schematic, circuit diagram, BOM, tools/software used..._
 
 ## Software
 
