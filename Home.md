@@ -5,6 +5,8 @@ This competition enables students to learn and improve robotic skills through a 
 
 Our strategy is explained on [this page](https://github.com/NJurquet/FBG/wiki/Our-strategy).
 
+Want to know more about our team ? Check out our [team presentation page](https://github.com/NJurquet/FBG/wiki/Team-presentation)!
+
 This year's theme is **The Show Must Go On** and the playground is shown below:
 
 ![2025 Eurobot playground](https://github.com/user-attachments/assets/f8035fce-03d8-47a4-b7d5-9f1140674d38)
