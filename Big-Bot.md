@@ -11,7 +11,7 @@ _Describe how the Big Bot work in terms of actions to earn points._
 - **Caster Wheels**: 3 × 155mm caster wheels  
   [🔗 Product link](https://www.amazon.com.be/-/en/Bearings-Bearing-Transfer-Conveyor-Capacity/dp/B0CCXHRM29)
 
-- **3D Printed Parts**: Custom mounts and supports
+- **3D Printed Parts**: Custom mounts and supports [3D files .STL and .STEP](https://github.com/NJurquet/FBG/tree/main/BIG_BOT/3D_design)
 
 ---
 
