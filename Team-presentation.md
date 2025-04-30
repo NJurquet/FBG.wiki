@@ -1,14 +1,16 @@
 ## Roles
+Our team is composed of 5 ECAM students specializing in Informatics or Electronics.
 
-Our team is composed of 5 ECAM students studying Informatic or Electronics.
+### Informatics Students
+Dori-Tos: Software developer for SIMA and Big Bot
 
-### Informatic students
-Dori-Tos : Code developper on SIMA and Big Bot \  
-Yessboom : Code developper on SIMA and Big Bot
-ARTHURVANBELLE : 3D design and SIMA parameters fine tuning
+Yessboom: Software developer for SIMA and Big Bot
 
-### Electronics students
-BNoteris : Mechanics engineer and PCB designer 
-NJurquet : Supervisor, SIMA parameters fine tuning, electronics designer, github master, Big Bot setup
+ARTHURVANBELLE: 3D designer and SIMA parameter fine-tuning
+
+### Electronics Students
+BNoteris: Mechanical engineer and PCB designer
+
+NJurquet: Team supervisor, SIMA parameter fine-tuning, electronics designer, GitHub manager, and Big Bot setup
 
  
