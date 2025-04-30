@@ -7,8 +7,7 @@ _Describe how the superstar and groupies work in terms of actions to earn points
 _Everything related to the mechanical part of the robots: body (materials, dimensions), 3D prints, tools/software used..._
 
 ## Hardware
-
-## Hardware
+_Circuit diagram, components, BOM, power supply..._
 
 ### 🔧 Structure
 
