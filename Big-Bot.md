@@ -77,8 +77,8 @@ _[Circuit image]_
 The code structure is based on a command & sequences pattern, it can be broken down into different parts :
 - A series of interfaces with the hardware elements designed for an ease of use in the code
 - Multiple commands calling the hardware interfaces and representing the actions needed of the robot (they obviously take arguments into parameters to tune the commands themselves), the commands are themselves separated into 2 types : 
-- A first one that is executed one time and then considered finished
-- A second one that gives a time needed for its execution (the majority of the commands, because the hardware needs some delays with the I2C for example)
+  - A first one that is executed one time and then considered finished
+  - A second one that gives a time needed for its execution (the majority of the commands, because the hardware needs some delays with the I2C for example)
 - A series of sequences (in sequences creator) that represent the order of the needed actions
 - A sequence manager that calls the commands and then the sequences one after the other
 - A FSM that represents the continuous call of the sequence manager and permits interruption by the ultrasonic sensors
