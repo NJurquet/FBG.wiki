@@ -71,8 +71,9 @@ _[Circuit image]_
 - **I2C LCD 4x20 characters**:  
   - 1 × HD44780 2004 Ecran LCD 4x20 [🔗Product link](https://www.amazon.fr/gp/product/B0822Q96CX/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&th=1)
 
-### Software
-## Code design
+## Software
+
+### Code design
 The code structure is based on a command & sequences pattern, it can be broken down into different parts :
 - A series of interfaces with the hardware elements designed for an ease of use in the code
 - Multiple commands calling the hardware interfaces and representing the actions needed of the robot (they obviously take arguments into parameters to tune the commands themselves)
@@ -81,9 +82,9 @@ The code structure is based on a command & sequences pattern, it can be broken d
 - A FSM that represents the continuous call of the sequence manager and permits interruption by the ultrasonic sensors
 - Finally, a robot class that takes all the previous elements into one cohesive object
 
-## Class diagram
+### Class diagram
 
-## Libraries
+### Libraries
 Such as shown in the requirements.txt, here are the libraries used:
 - gpiozero: version 2.0.1
 - adafruit-circuitpython-servokit: version 1.3.19
@@ -95,10 +96,10 @@ Such as shown in the requirements.txt, here are the libraries used:
 
 The first four are linked to the gpio & the hardware interfaces, the three last are used in testing
 
-## Execution
+### Execution
 See the [README.md](https://github.com/NJurquet/FBG/blob/main/README.md)
 
-## Software used
+### Software used
 - To ease the work with the RPI we gave it a second WI-FI interface (it can create its own WI-FI while connecting to another one with access to internet) 
 - The first way to connect to the RPI was through a SSH connection (while being connected to its WI-FI) primarly while using VSCode & its extention Remote Explorer. The name of the remote is ```raspberryfbg.local``` and its password is ```fatbottomedgirls```
 
