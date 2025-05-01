@@ -96,16 +96,14 @@ Such as shown in the requirements.txt, here are the libraries used:
 The first four are linked to the gpio & the hardware interfaces, the three last are used in testing
 
 ## Execution
-See the README.md
+See the ```README.md```
 
 ## Software used
 - To ease the work with the RPI we gave it a second WI-FI interface (it can create its own WI-FI while connecting to another one with access to internet) 
-- The first way to connect to the RPI was through a SSH connection (while being connected to its WI-FI) primarly while using VSCode & its extention Remote Explorer. 
-```bash
-The name of the remote is raspberryfbg.local and its password is fatbottomedgirls
-```
-- The other way to connect to the RPI is by using RealVNC Viewer, it permits an access to the UI of the RPI (even if it leads to a delay in the actions), in this case the VNC Server is ```bash raspberryfbg.local ```
-=> More info in README.md
+- The first way to connect to the RPI was through a SSH connection (while being connected to its WI-FI) primarly while using VSCode & its extention Remote Explorer. The name of the remote is ```raspberryfbg.local``` and its password is ```fatbottomedgirls```
+
+- The other way to connect to the RPI is by using RealVNC Viewer, it permits an access to the UI of the RPI (even if it leads to a delay in the actions), in this case the VNC Server is ```raspberryfbg.local ```
+=> More info in ```README.md```
 
 _Explanation of code structure and how it was designed. Class diagram, Sequence diagram, libraries, tools/software used...
 The setup is already written in [README.md](https://github.com/NJurquet/FBG/blob/main/README.md)_
