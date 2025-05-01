@@ -71,7 +71,38 @@ _[Circuit image]_
 - **I2C LCD 4x20 characters**:  
   - 1 × HD44780 2004 Ecran LCD 4x20 [🔗Product link](https://www.amazon.fr/gp/product/B0822Q96CX/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&th=1)
 
-## Software
+### Software
+## Code design
+The code structure is based on a command & sequences pattern, it can be broken down into different parts :
+- A series of interfaces with the hardware elements designed for an ease of use in the code
+- Multiple commands calling the hardware interfaces and representing the actions needed of the robot (they obviously take arguments into parameters to tune the commands themselves)
+- A series of sequences (sequences creator) that represent the order of the needed actions
+- A sequence manager that calls the commands and then the sequences one after the other
+- A FSM that represents the continuous call of the sequence manager and permits interruption by the ultrasonic sensors
+- Finally, a robot class that takes all the previous elements into one cohesive object
+
+## Class diagram
+
+## Libraries
+Such as shown in the requirements.txt here are the libraries used:
+- gpiozero: version 2.0.1
+- adafruit-circuitpython-servokit: version 1.3.19
+- RPLCD: version 1.4.0
+- smbus2: version 0.5.0
+- pytest: version 8.3.5
+- coverage: version 7.6.12
+- pytest-cov: version 6.0.0
+
+The first part are linked to the gpio & then the hardware, the second is used in testing
+
+## Execution
+To execute the code you need to call the main class as an import and then give the parameters of the match (score : projected score of the big bot & color : blue or yellow), like this : python -m BIG_BOT.src.main --score SOME_SCORE --color YELLOW_OR_BLUE
+
+## Software used
+- To ease the work with the RPI we gave it a second WI-FI interface (it can create its own WI-FI while connecting to another one with access to internet) 
+and we used a SSH connection (while being connected to its WI-FI) primarly while using VSCode & its extention Remote Explorer
+The name of the remote is raspberryfbg.local and its password is fatbottomedgirls
+- The other way to connect to the RPI is by using RealVNC Viewer, it permits an access to the UI of the RPI (even if it leads to a delay in the actions), in this case the VNC Server is raspberryfbg.local
 
 _Explanation of code structure and how it was designed. Class diagram, Sequence diagram, libraries, tools/software used...
 The setup is already written in [README.md](https://github.com/NJurquet/FBG/blob/main/README.md)_
