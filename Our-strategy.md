@@ -13,7 +13,8 @@ The Init phase is needed to fit into the limit of the competition:
 ## Action phase
 - After having everything setup we can pull the reedswitch when the match begins, the servos will pass in deployed state and the claws will fall into place.
 - The robot can then move forward and deploy the weight of the banner (2nd state of the back servo), then it goes back nearly against the terrain limit to push the weight and the back servo (3rd state) deploys the banner itself, if the deployement is good we gain ```20 points```.
-- The robot goes then into phase 2, its objective is to go into the end zone, but it will have to wait that the SIMAs are out of the way.  We used a custom timer to tell the robot to wait for the 95th second before going into the final zone after that is has 5 seconds to enter it and to stop (largely enough), if it succeeds it will give us ```10 points```.
+- The robot goes then into phase 2, its objective is to go into the end zone, but it will have to wait that the SIMAs are out of the way.  
+We used a custom timer to tell the robot to wait for the 95th second before going into the final zone after that is has 5 seconds to enter it and to stop (largely enough), if it succeeds it will give us ```10 points```.
 
 The total points given by the Big Bot if everything goes to plan is the addition of the real points + the LCD prediction bonus : 
 ```20 + 10 + (30 - 30 + 20) = 50```.
