@@ -2,7 +2,7 @@
 
 For the superstar and groupies, we were targeting the maximum number of points we could get with SIMA, which is `40 points`.
 
-#### The superstar is valid on stage at the end of the match `5 points`
+**The superstar is valid on stage at the end of the match `5 points`**
 
 We decided to adopt a line following strategy for the movement of our SIMA.
 The lines drawn on the playing field and their optimal position made this option viable to test.
@@ -10,12 +10,12 @@ The lines drawn on the playing field and their optimal position made this option
 All of our SIMA have 2 IR sensors, each one placed on one side.
 The general behaviour is to turn right if the right sensor detects white, turn left if the left sensor detects white and move forward if both detects either black or white.
 
-#### The superstar is close to the stage edge at the end of the match `15 points`
+**The superstar is close to the stage edge at the end of the match `15 points`**
 
 To ensure the superstar stop at a position from the stage that is as close as possible to the edge, a timer was used to statically stop based on a specific time value. This value is hardcoded.
 To ensure more robust results, the turning "power" was used dynamically, so in the initial straight line it does not turn much (reducing time uncertainty), but in the 90° turn it does it with more power.
 
-#### Areas of the pit are occupied by at least one team groupie at the end of the match `10 points`
+**Areas of the pit are occupied by at least one team groupie at the end of the match `10 points`**
 
 By having 2 groupies, we targeted the 2 areas on our side to get `2 * 5 points`.
 The idea was to follow the line until detecting the first perpendicular line (on the first area).
@@ -27,7 +27,7 @@ The way we managed entering the different areas was simple. If it should go to t
 
 **Note:** In order to pass that initial line reunion, the top groupie should just go forward when detecting both white as the line is almost straight, and the bottom groupie turn left or right depending on if we are on blue or yellow side.
 
-#### All SIMA make the party `10 points`
+**All SIMA make the party `10 points`**
 
 Those points were obtained by placing a servo motor with a LED on all the SIMA so they all have a rotating and toggling LED simulating a party environment.
 After reaching their goal or the time limit of 100 seconds, all SIMA enter a celebration state runing indefinitely.
