@@ -2,6 +2,8 @@
 
 For the superstar and groupies, we were targeting the maximum number of points we could get with SIMA, which is `40 points`.
 
+All SIMA must be started by pulling a reed switch rope so it knows when the match starts.
+
 **Obstacle avoidance**
 
 To homologate each SIMA, they must not enter in contact with other robots, so made sure to stop when detecting an obstacle.
