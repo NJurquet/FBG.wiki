@@ -2,6 +2,14 @@
 
 For the superstar and groupies, we were targeting the maximum number of points we could get with SIMA, which is `40 points`.
 
+**Obstacle avoidance**
+
+To homologate each SIMA, they must not enter in contact with other robots, so made sure to stop when detecting an obstacle.
+It always check if there is an obstacle with 2 ultrasonic sensors, if it does, it enters an obstacle avoidance state that stop the motors and check again for obstacle.
+If there is no (or no more) obstacle, it continues where the robot was previously.
+
+Note that the left or right US sensor, depending on if it starts on yellow or blue side, should be temporarily disabled at the beginning, as the private cans near the stage are completely in the range of those sensors.
+
 **The superstar is valid on stage at the end of the match `5 points`**
 
 We decided to adopt a line following strategy for the movement of our SIMA.
