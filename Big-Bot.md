@@ -23,6 +23,7 @@ The custom PCB used for our project was designed using [KiCad](https://www.kicad
 
 ### Circuit diagram
 
+![FBG-Big Bot Circuit](https://github.com/user-attachments/assets/93b75025-3866-4125-9513-51205375ecca)
 
 
 ### 🔌 Power Supply
