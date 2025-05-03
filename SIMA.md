@@ -7,6 +7,10 @@ _Everything related to the mechanical part of the robots: body (materials, dimen
 
 _Circuit diagram, components, BOM, power supply..._
 
+### Circuit diagram
+
+![SIMA Circuit](https://github.com/user-attachments/assets/dbcfc1a5-fc58-482c-8620-0522fe022629)
+
 ## Software
 
 The SIMA code was written and used with [Arduino IDE](https://www.arduino.cc/).
