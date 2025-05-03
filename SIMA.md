@@ -5,11 +5,43 @@ _Everything related to the mechanical part of the robots: body (materials, dimen
 
 ## Hardware
 
-_Circuit diagram, components, BOM, power supply..._
+> [!IMPORTANT]
+> All hardware is provided for 1 SIMA whether it is a superstar or groupie.
+> The few specific components will be specified as such.
 
 ### Circuit diagram
 
 ![SIMA Circuit](https://github.com/user-attachments/assets/dbcfc1a5-fc58-482c-8620-0522fe022629)
+
+> [!NOTE]
+> The superstar does not need the start left button, removing the usage of `pin 12`
+
+### Power supply
+
+- **9V battery**
+- **Emergency button**: 1 × A01ES Twist release emergency stop push button [🔗Product link](https://befr.rs-online.com/web/p/emergency-stop-push-buttons/2195813)
+
+### Control
+
+- **Arduino**: 1 × Arduino UNO
+- **ReedSwitch**: 1 × Magnetic reed switch [🔗Product link](https://amzn.eu/d/eelB27h)
+- **Left/right side switch [Groupies]**: 1 × ON-ON 3 pins switch [🔗Product link](https://amzn.eu/d/4pn0QiK)
+
+### Mobility
+
+- **DC motors [Groupies]**: 2 × TT gear motor [🔗Product link](https://amzn.eu/d/1oLBnhu)
+- **Chassis + motors [Superstar]**: 1 × 2WD miniQ Robot Chassis [🔗Product link](https://www.dfrobot.com/product-367.html)
+- **Motor shield**: 1 × Adafruit motor shield v2 [🔗Product link](https://amzn.eu/d/iwLuhT3)
+
+### Sensors
+
+- **Ultrasonic sensor**: 2 × HC-SR04
+- **IR sensor**: 2 × FC-51
+
+### Celebration
+
+- **Servo motor**: 1 × Micro servo SG90
+- **LED**: 1 × Typical Arduino LED
 
 ## Software
 
