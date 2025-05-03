@@ -16,15 +16,13 @@ _Everything related to the mechanical part of the robot: body (materials, dimens
 
 The custom PCB used for our project was designed using [KiCad](https://www.kicad.org/).
 
-_[Schema
+
 <img width="1217" alt="Schematic" src="https://github.com/user-attachments/assets/c6055871-ff3f-4e0d-9128-ae26e2decbf0" />
-tic image]_
+tic 
 
 ### Circuit diagram
 
-_[Circuit im
 <img width="919" alt="PCB Design" src="https://github.com/user-attachments/assets/16c9a974-e922-4ba3-9a7f-1badec9adfe9" />
-age]_
 
 ### 🔌 Power Supply
 
