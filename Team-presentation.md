@@ -12,6 +12,6 @@ We all worked on multiple aspects of the project but the section below shows our
 ### Electronics Students
 - **BNoteris**: Mechanical engineer and PCB designer
 
-- **NJurquet**: Team supervisor, SIMA parameter fine-tuning, electronics designer, GitHub manager, and Big Bot setup
+- **NJurquet**: Team supervisor, SIMA hardware/software developer, electronics designer, GitHub manager, and Big Bot setup
 
  
