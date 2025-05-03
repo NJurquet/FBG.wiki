@@ -18,11 +18,12 @@ The custom PCB used for our project was designed using [KiCad](https://www.kicad
 
 
 <img width="1217" alt="Schematic" src="https://github.com/user-attachments/assets/c6055871-ff3f-4e0d-9128-ae26e2decbf0" />
+<img width="919" alt="PCB Design" src="https://github.com/user-attachments/assets/16c9a974-e922-4ba3-9a7f-1badec9adfe9" />
 
 
 ### Circuit diagram
 
-<img width="919" alt="PCB Design" src="https://github.com/user-attachments/assets/16c9a974-e922-4ba3-9a7f-1badec9adfe9" />
+
 
 ### 🔌 Power Supply
 
