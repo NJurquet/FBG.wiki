@@ -18,7 +18,7 @@ The custom PCB used for our project was designed using [KiCad](https://www.kicad
 
 
 <img width="1217" alt="Schematic" src="https://github.com/user-attachments/assets/c6055871-ff3f-4e0d-9128-ae26e2decbf0" />
-tic 
+
 
 ### Circuit diagram
 
