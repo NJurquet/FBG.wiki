@@ -19,14 +19,35 @@ It then use each of the interfaced hardware classes to perform actions.
 
 ![SIMA Class Diagram](https://github.com/user-attachments/assets/2c630e6e-45ed-45e3-b297-d77f604b6bc3)
 
-### Superstar
+### Superstar FSM
 
-_Explain superstar specific code/behaviour: managing stage edge stop._
+1. Loop in the `INIT` state until the reed switch is pulled, meaning the match has started.
+2. Wait until the 85th second from the start of the match in the `WAIT` state, then move to the `CHECK_OBSTACLE` state.
+3. `CHECK_OBSTACLE` will check the distance of each ultrasonic sensor and compare it to the obstacle distance treshold.
+    - If the distance is below the treshold, an obstacle is detected, it moves to the `AVOID_OBSTACLE` state.
+    - If the distance is above the treshold, no obstacle are detected, it moves to the rest of the logic which is the `FOLLOW_LINE` state.
+4. When avoiding in the `AVOID_OBSTACLE` state, it stops the motors and directly return to `CHECK_OBSTACLE`.
+5. `FOLLOW_LINE` state will read IR sensors and adapt motors direction to follow the line.
+    - If it reaches the time at which the superstar should reach the stage edge, it moves to the `STOP` state.
+    - Otherwise, it always go back to the `CHECK_OBSTACLE` state.
+6. At anytime in the FSM, if it reaches the match time limit of 100 seconds, it moves to the `STOP` state, which stops the motors and directly moves to the `CELEBRATE` state.
+7. Stays in the `CELEBRATE` state indefinitely to make the party (match has ended).
 
-![Superstar FSM](https://github.com/user-attachments/assets/79b4ea46-c917-4794-a2f4-00d928d1a08e)
+![FBG-Superstar FSM](https://github.com/user-attachments/assets/30bbbe6c-92f0-4f04-b329-71ea31cf0c64)
 
-### Groupies
+### Groupies FSM
 
-_Explain groupies specific code/behaviour: managing zone entering, switch for left/right start._
+1. Loop in the `INIT` state until the reed switch is pulled, meaning the match has started.
+2. Wait until the 85th (bottom groupie) or 87th (top groupie) second from the start of the match in the `WAIT` state, then move to the `CHECK_OBSTACLE` state.
+3. `CHECK_OBSTACLE` will check the distance of each ultrasonic sensor and compare it to the obstacle distance treshold.
+    - If the distance is below the treshold, an obstacle is detected, it moves to the `AVOID_OBSTACLE` state.
+    - If the distance is above the treshold, no obstacle are detected, it moves to the rest of the logic which is the `FOLLOW_LINE` or `ENTER_ZONE` states depending on if the zone entering time is reached.
+4. When avoiding in the `AVOID_OBSTACLE` state, it stops the motors and directly return to `CHECK_OBSTACLE`.
+5. `FOLLOW_LINE` state will read IR sensors and adapt motors direction to follow the line, then go back to `CHECK_OBSTACLE` state.
+6. `ENTER_ZONE` state will make the groupie move in a highly (top groupie) or slightly (bottom groupie) curved trajectory to reach its target area.
+    - If it reaches the time at which the groupie has entered the area, it moves to the `STOP` state.
+    - Otherwise, it always go back to the `CHECK_OBSTACLE` state.
+7. At anytime in the FSM, if it reaches the match time limit of 100 seconds, it moves to the `STOP` state, which stops the motors and directly moves to the `CELEBRATE` state.
+8. Stays in the `CELEBRATE` state indefinitely to make the party (match has ended).
 
-![Groupies FSM](https://github.com/user-attachments/assets/f3674b4c-3a5c-4fbd-88e5-a5802aa9b898)
+![FBG-Groupie FSM](https://github.com/user-attachments/assets/235582a3-ecf3-4de9-94fb-70042587ec1f)
