@@ -96,7 +96,8 @@ The code structure is based on a command & sequences pattern, it can be broken d
 - Finally, a robot class that takes all the previous elements into one cohesive object
 
 ### Class diagram
-![FBG-Final Class Diagram drawio](https://github.com/user-attachments/assets/697f042c-7bef-4a09-921b-3b1f8d164321)
+![FBG-Final Class Diagram_part1 drawio](https://github.com/user-attachments/assets/6140cb17-5a9b-4201-ab2c-a007727648f6)
+![FBG-Final Class Diagram_part2 drawio](https://github.com/user-attachments/assets/5d572830-1cdd-446c-84c4-d2579ffbc8f4)
 
 ### Libraries
 
@@ -117,6 +118,3 @@ There is also some dev depedencices for unit tests:
 - The first way to connect to the RPI was through a SSH connection (while being connected to its WI-FI). We primarly used [VSCode](https://code.visualstudio.com/) and its extention [Remote - SSH](https://marketplace.visualstudio.com/items/?itemName=ms-vscode-remote.remote-ssh). Being connected to the RPi network, we could easily access it without the need to know the IP address by using the local hostname `raspberryfbg.local`.
 - The other way to connect to the RPI is by using [RealVNC Viewer](https://www.realvnc.com/en/connect/download/viewer/?lai_vid=dPM4M1eBlinV&lai_sr=10-14&lai_sl=l), it enable an access to the UI of the RPI (even if it leads to a delay in the actions).
 → More info in [README.md](https://github.com/NJurquet/FBG/blob/main/README.md)
-
-_Explanation of code structure and how it was designed. Class diagram, Sequence diagram, libraries, tools/software used...
-The setup is already written in [README.md](https://github.com/NJurquet/FBG/blob/main/README.md)_
