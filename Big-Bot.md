@@ -16,14 +16,13 @@ _Everything related to the mechanical part of the robot: body (materials, dimens
 
 The custom PCB used for our project was designed using [KiCad](https://www.kicad.org/).
 
+[<img width="1217" alt="Schematic" src="https://github.com/user-attachments/assets/c6055871-ff3f-4e0d-9128-ae26e2decbf0" />](https://github.com/user-attachments/assets/c6055871-ff3f-4e0d-9128-ae26e2decbf0)
 
-<img width="1217" alt="Schematic" src="https://github.com/user-attachments/assets/c6055871-ff3f-4e0d-9128-ae26e2decbf0" />
-<img width="919" alt="PCB Design" src="https://github.com/user-attachments/assets/16c9a974-e922-4ba3-9a7f-1badec9adfe9" />
-
+[<img width="919" alt="PCB Design" src="https://github.com/user-attachments/assets/16c9a974-e922-4ba3-9a7f-1badec9adfe9" />](https://github.com/user-attachments/assets/16c9a974-e922-4ba3-9a7f-1badec9adfe9)
 
 ### Circuit diagram
 
-![FBG-Big Bot Circuit](https://github.com/user-attachments/assets/93b75025-3866-4125-9513-51205375ecca)
+[![FBG-Big Bot Circuit](https://github.com/user-attachments/assets/93b75025-3866-4125-9513-51205375ecca)](https://github.com/user-attachments/assets/93b75025-3866-4125-9513-51205375ecca)
 
 
 ### 🔌 Power Supply
