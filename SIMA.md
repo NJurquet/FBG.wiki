@@ -11,7 +11,7 @@ _Everything related to the mechanical part of the robots: body (materials, dimen
 
 ### Circuit diagram
 
-![SIMA Circuit](https://github.com/user-attachments/assets/dbcfc1a5-fc58-482c-8620-0522fe022629)
+[![SIMA Circuit](https://github.com/user-attachments/assets/dbcfc1a5-fc58-482c-8620-0522fe022629)](https://github.com/user-attachments/assets/dbcfc1a5-fc58-482c-8620-0522fe022629)
 
 > [!NOTE]
 > The superstar does not need the start left button, removing the usage of `pin 12`
@@ -53,7 +53,7 @@ Classes are created by using a `.h` header file for definitions and a `.cpp` C++
 SIMA are using a **FSM** by always being in a `State`.
 It then use each of the interfaced hardware classes to perform actions.
 
-![SIMA Class Diagram](https://github.com/user-attachments/assets/2c630e6e-45ed-45e3-b297-d77f604b6bc3)
+[![SIMA Class Diagram](https://github.com/user-attachments/assets/2c630e6e-45ed-45e3-b297-d77f604b6bc3)](https://github.com/user-attachments/assets/2c630e6e-45ed-45e3-b297-d77f604b6bc3)
 
 ### Superstar FSM
 
@@ -69,7 +69,7 @@ It then use each of the interfaced hardware classes to perform actions.
 6. At anytime in the FSM, if it reaches the match time limit of 100 seconds, it moves to the `STOP` state, which stops the motors and directly moves to the `CELEBRATE` state.
 7. Stays in the `CELEBRATE` state indefinitely to make the party (match has ended).
 
-![FBG-Superstar FSM](https://github.com/user-attachments/assets/30bbbe6c-92f0-4f04-b329-71ea31cf0c64)
+[![FBG-Superstar FSM](https://github.com/user-attachments/assets/30bbbe6c-92f0-4f04-b329-71ea31cf0c64)](https://github.com/user-attachments/assets/30bbbe6c-92f0-4f04-b329-71ea31cf0c64)]
 
 ### Groupies FSM
 
@@ -86,4 +86,4 @@ It then use each of the interfaced hardware classes to perform actions.
 7. At anytime in the FSM, if it reaches the match time limit of 100 seconds, it moves to the `STOP` state, which stops the motors and directly moves to the `CELEBRATE` state.
 8. Stays in the `CELEBRATE` state indefinitely to make the party (match has ended).
 
-![FBG-Groupie FSM](https://github.com/user-attachments/assets/235582a3-ecf3-4de9-94fb-70042587ec1f)
+[![FBG-Groupie FSM](https://github.com/user-attachments/assets/235582a3-ecf3-4de9-94fb-70042587ec1f)](https://github.com/user-attachments/assets/235582a3-ecf3-4de9-94fb-70042587ec1f)]
