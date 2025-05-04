@@ -96,8 +96,7 @@ The code structure is based on a command & sequences pattern, it can be broken d
 - Finally, a robot class that takes all the previous elements into one cohesive object
 
 ### Class diagram
-
-_[Class diagram image]_
+![FBG-Final Class Diagram drawio](https://github.com/user-attachments/assets/697f042c-7bef-4a09-921b-3b1f8d164321)
 
 ### Libraries
 
