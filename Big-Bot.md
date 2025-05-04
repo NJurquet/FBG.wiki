@@ -100,7 +100,7 @@ The code structure is based on a command & sequences pattern, it can be broken d
 [![FBG-Final Class Diagram_part2 drawio](https://github.com/user-attachments/assets/adf7513c-9b1c-40cb-9d83-16dc88c9bbf4)](https://github.com/user-attachments/assets/adf7513c-9b1c-40cb-9d83-16dc88c9bbf4)
 
 ### Flow Diagram
-![Flow Diagram of the Big Bot ](https://imgur.com/a/5h7Ut4l)
+![Flow Diagram of the Big Bot ](https://i.imgur.com/ljCic9N.png)
 
 
 ### Libraries
