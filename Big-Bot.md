@@ -1,14 +1,11 @@
-## Robot & actions
-
-_Describe how the Big Bot work in terms of actions to earn points._
-
 ## Mechanical
 
-_Everything related to the mechanical part of the robot: body (materials, dimensions), mechanisms (cans grabbers, stepper belt, wheels, tribune builder plate), 3D prints, tools/software used..._
 - **Chassis**: MakerBeam 15mm profile set  
 - **Wheels**: 2 × 65mm rubber wheels  
 - **Caster Wheels**: 3 × 155mm caster wheels [🔗Product link](https://www.amazon.com.be/-/en/Bearings-Bearing-Transfer-Conveyor-Capacity/dp/B0CCXHRM29)
 - **3D Printed Parts**: Custom mounts and supports [3D files .STL and .STEP](https://github.com/NJurquet/FBG/tree/main/BIG_BOT/3D_design)
+
+3D printed parts were all designed in [Fusion 360](https://www.autodesk.com/products/fusion-360/overview) and sliced with [Prusa Slicer](https://www.prusa3d.com/page/prusaslicer_424/).
 
 ## Hardware
 
@@ -23,7 +20,6 @@ The custom PCB used for our project was designed using [KiCad](https://www.kicad
 ### Circuit diagram
 
 [![FBG-Big Bot Circuit](https://github.com/user-attachments/assets/93b75025-3866-4125-9513-51205375ecca)](https://github.com/user-attachments/assets/93b75025-3866-4125-9513-51205375ecca)
-
 
 ### 🔌 Power Supply
 
@@ -100,8 +96,8 @@ The code structure is based on a command & sequences pattern, it can be broken d
 [![FBG-Final Class Diagram_part2 drawio](https://github.com/user-attachments/assets/adf7513c-9b1c-40cb-9d83-16dc88c9bbf4)](https://github.com/user-attachments/assets/adf7513c-9b1c-40cb-9d83-16dc88c9bbf4)
 
 ### Flow Diagram
-![Flow Diagram of the Big Bot ](https://i.imgur.com/ljCic9N.png)
 
+![Flow Diagram of the Big Bot ](https://i.imgur.com/ljCic9N.png)
 
 ### Libraries
 
