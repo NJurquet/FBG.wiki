@@ -59,9 +59,7 @@ The custom PCB used for our project was designed using [KiCad](https://www.kicad
   - 2 × Momentary switches [🔗Product link](https://www.amazon.com.be/-/en/InduSKY-Switch-Momentary-Instant-Switches/dp/B08734MSDD)
 
 - **Ultrasonic sensors**:
-  - 7 x HC-SR04 [🔗Product link](https://www.amazon.com.be/-/en/Ultrasonic-Compatible-HC-SR04-Distance-Supports/dp/B0DRXYF81G)
-
-- **PCB**: Custom-designed PCB (details TBD)
+  - 6 x HC-SR04 [🔗Product link](https://www.amazon.com.be/-/en/Ultrasonic-Compatible-HC-SR04-Distance-Supports/dp/B0DRXYF81G)
 
 ---
 
