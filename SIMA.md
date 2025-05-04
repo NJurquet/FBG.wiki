@@ -1,6 +1,5 @@
 ## Mechanical
 
-_Everything related to the mechanical part of the robots: body (materials, dimensions), 3D prints, tools/software used..._
 - **3D Printed Parts**: Custom mounts and supports [3D files .STL and .STEP](https://github.com/NJurquet/FBG/tree/main/SIMA/3D_design)
 
 ## Hardware
@@ -69,7 +68,7 @@ It then use each of the interfaced hardware classes to perform actions.
 6. At anytime in the FSM, if it reaches the match time limit of 100 seconds, it moves to the `STOP` state, which stops the motors and directly moves to the `CELEBRATE` state.
 7. Stays in the `CELEBRATE` state indefinitely to make the party (match has ended).
 
-[![FBG-Superstar FSM](https://github.com/user-attachments/assets/30bbbe6c-92f0-4f04-b329-71ea31cf0c64)](https://github.com/user-attachments/assets/30bbbe6c-92f0-4f04-b329-71ea31cf0c64)]
+[![FBG-Superstar FSM](https://github.com/user-attachments/assets/30bbbe6c-92f0-4f04-b329-71ea31cf0c64)](https://github.com/user-attachments/assets/30bbbe6c-92f0-4f04-b329-71ea31cf0c64)
 
 ### Groupies FSM
 
@@ -86,4 +85,4 @@ It then use each of the interfaced hardware classes to perform actions.
 7. At anytime in the FSM, if it reaches the match time limit of 100 seconds, it moves to the `STOP` state, which stops the motors and directly moves to the `CELEBRATE` state.
 8. Stays in the `CELEBRATE` state indefinitely to make the party (match has ended).
 
-[![FBG-Groupie FSM](https://github.com/user-attachments/assets/235582a3-ecf3-4de9-94fb-70042587ec1f)](https://github.com/user-attachments/assets/235582a3-ecf3-4de9-94fb-70042587ec1f)]
+[![FBG-Groupie FSM](https://github.com/user-attachments/assets/235582a3-ecf3-4de9-94fb-70042587ec1f)](https://github.com/user-attachments/assets/235582a3-ecf3-4de9-94fb-70042587ec1f)
